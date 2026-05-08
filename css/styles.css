@@ -16,6 +16,9 @@ body {
 
 @media (max-width: 768px) {
     .carousel-caption {
+        height: 250px;
+    }
+    .carousel-caption {
         max-width: 85%;
         padding: 8px 12px;
         font-size: 14px;
