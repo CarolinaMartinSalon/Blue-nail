@@ -1,0 +1,64 @@
+body {
+    background: linear-gradient(to right, #f6eff3, #ebc5d9);
+}
+.carrusel-img {
+    object-fit: cover; 
+    height: 500px;
+}
+
+.carousel-caption {
+    background: rgba(0, 0, 0, 0.5); 
+    padding: 10px;
+    border-radius: 10px;
+    max-width: 40%;
+    margin: 0 auto;
+}
+
+@media (max-width: 768px) {
+    .carousel-caption {
+        max-width: 85%;
+        padding: 8px 12px;
+        font-size: 14px;
+    }
+
+    .carousel-caption h2 {
+        font-size: 18px;
+    }
+
+    .carousel-caption p {
+        font-size: 12px;
+    }
+}
+
+.bg-contacto {
+    background: linear-gradient(to right, #f8f9fa, #e3f2fd);
+    min-height: 100vh;
+}
+.position-absolute.top-50 {
+    background-color: rgba(0, 0, 0, 0.4);
+    padding: 20px;
+    border-radius: 10px;
+}   
+
+.hero-text {
+    background-color: rgba(0, 0, 0, 0.4);
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.img-logo {
+    width: 45px; 
+    height: auto;
+}
+
+.card-img-top {
+    height: 200px; 
+    object-fit: cover;
+    border: none;
+    transition: all 0.3s ease;
+}
+
+.card-img-top:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
